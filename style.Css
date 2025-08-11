@@ -1,0 +1,29 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.container{
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    color: green;
+} 
+.registration{
+    font-family: algerian;
+    text-align: center;
+    border-bottom: 3px dashed green;
+    
+}
+form{
+    display: flex;
+    flex-wrap: wrap;
+}
+form.input{
+    width: calc(100%3 -30px);
+    margin:50px ;
+    height: 45px;
+    width: 100%;
+}
+
